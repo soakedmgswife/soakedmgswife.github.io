@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.soakedmgswife.twa",
-        "sha256_cert_fingerprints": ["53:D6:F8:0E:7E:A8:03:1B:9B:E3:8A:1D:E0:3D:71:75:2B:4D:72:35:91:0E:BF:C1:F0:7E:E8:7E:E3:80:96:4C"]
+        "sha256_cert_fingerprints": ["99:A0:7D:DC:5A:11:8E:9E:F4:C5:86:A8:44:E8:C5:81:B0:AB:52:08:09:48:6E:88:9F:52:57:5B:30:AF:01:BF"]
       }
     }]
