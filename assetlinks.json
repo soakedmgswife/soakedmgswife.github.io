@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.soakedmgswife.twa",
+        "sha256_cert_fingerprints": ["99:A0:7D:DC:5A:11:8E:9E:F4:C5:86:A8:44:E8:C5:81:B0:AB:52:08:09:48:6E:88:9F:52:57:5B:30:AF:01:BF"]
+      }
+    }]
